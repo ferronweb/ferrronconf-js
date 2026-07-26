@@ -1,6 +1,6 @@
 {
   "name": "ferronconf",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "A TypeScript library for parsing ferron.conf configuration files — a domain-specific language for Ferron web server configurations.",
   "license": "MIT",
   "type": "module",
