@@ -1,17 +1,17 @@
 {
   "name": "ferronconf",
-  "version": "0.1.1",
+  "version": "0.1.0",
   "description": "A TypeScript library for parsing ferron.conf configuration files — a domain-specific language for Ferron web server configurations.",
   "license": "MIT",
   "type": "module",
   "exports": {
     ".": {
       "import": "./dist/esm/index.js",
-      "require": "./dist/cjs/index.js",
+      "require": "./dist/cjs/index.cjs",
       "types": "./dist/esm/index.d.ts"
     }
   },
-  "main": "./dist/cjs/index.js",
+  "main": "./dist/cjs/index.cjs",
   "module": "./dist/esm/index.js",
   "types": "./dist/esm/index.d.ts",
   "files": [
@@ -35,11 +35,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.5",
+    "ts2mjs": "^4.0.0",
     "typescript": "^7.0.2",
     "vitest": "^4.1.10"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json && tsc -p tsconfig.cjs.json",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.cjs.json && ts2mjs dist/cjs --cjs --remove-source",
     "lint": "biome check",
     "lint:fix": "biome check --write",
     "format": "biome format --write",
