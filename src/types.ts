@@ -1,4 +1,5 @@
 import type { Span } from "./span.js";
+
 export type { Span } from "./span.js";
 
 // ============================================================================
@@ -170,7 +171,7 @@ export function statementSpan(stmt: Statement): Span {
 }
 
 /** Get the trailing comment of a statement, if any. */
-function getTrailingComment(stmt: Statement): string | null {
+export function getTrailingComment(stmt: Statement): string | null {
   switch (stmt.kind) {
     case "directive":
       return stmt.data.trailingComment;

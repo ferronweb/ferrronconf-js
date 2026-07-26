@@ -8,10 +8,8 @@ import type {
   MatchBlock,
   MatcherExpression,
   Operand,
-  Operator,
   SnippetBlock,
   Statement,
-  StringPart,
   Value,
 } from "./types.js";
 import { operatorToString } from "./types.js";

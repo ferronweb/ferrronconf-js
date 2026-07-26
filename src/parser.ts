@@ -463,7 +463,6 @@ class Parser {
           const advanced = this.advanceOwned();
           if (advanced.kind.type === "interpEnd") {
             break;
-            // biome-ignore lint/style/noUselessElse: likely Biome's false-positive?
           } else if (advanced.kind.type === "identifier") {
             pathParts.push(advanced.kind.value);
           } else if (advanced.kind.type === "stringBare") {

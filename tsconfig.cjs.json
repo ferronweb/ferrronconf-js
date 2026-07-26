@@ -4,6 +4,6 @@
     "module": "CommonJS",
     "outDir": "./dist/cjs",
     "declarationDir": "./dist/esm",
-    "moduleResolution": "node"
+    "moduleResolution": "bundler"
   }
 }

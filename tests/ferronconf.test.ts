@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { ParseError, display, parse } from "../src/index.js";
+import type { StringPart } from "../src/index.js";
 import {
+  display,
   findDirectives,
   findHostBlocks,
   findMatchBlocks,
@@ -22,20 +23,14 @@ import {
   operandAsInteger,
   operandAsString,
   operatorToString,
+  ParseError,
+  parse,
   stringPartToString,
   valueAsBoolean,
   valueAsFloat,
   valueAsInteger,
   valueAsInterpolatedString,
   valueAsString,
-} from "../src/index.js";
-import type {
-  HostBlock,
-  HostLabels,
-  MatchBlock,
-  Statement,
-  StringPart,
-  Value,
 } from "../src/index.js";
 
 describe("ferronconf parser", () => {
